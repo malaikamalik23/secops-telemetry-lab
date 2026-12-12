@@ -28,4 +28,5 @@ venv/
 
 # Generated logs (keep only the small sample)
 logs/
-*.logout/
+*.log
+out/
