@@ -13,6 +13,7 @@ Everything is synthetic. Source IPs come from RFC 5737 documentation ranges (`19
 |`.pre-commit-config.yaml`|Runs gitleaks on every commit and blocks the commit if a secret is staged|
 |`SECURITY.md`|Scope, response SLA and coordinated disclosure path|
 |`docs/BRANCH\_PROTECTION.md`|Recommended GitHub branch ruleset and repo settings|
+|`docs/THREAT_MODEL.md`|STRIDE threat model for authentication, resume uploads, tenant isolation and certificate signing|
 |`src/siem\_loggen/`|The log generator (Python standard library only, 3.9+)|
 |`tests/`|Unit tests for the generator|
 
