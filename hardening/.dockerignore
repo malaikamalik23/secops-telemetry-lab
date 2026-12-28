@@ -1,0 +1,8 @@
+**/.env*
+**/*.pem
+**/*.key
+certs
+node_modules
+.git
+Dockerfile
+docker-compose.yml
