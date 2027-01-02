@@ -1,0 +1,2 @@
+# Development tools. The log generator itself has no third-party dependencies.
+pre-commit==4.7.0
